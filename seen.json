@@ -4126,5 +4126,41 @@
     "score": 5.3,
     "commute": 4,
     "first_seen": "2026-11-30T22:47:06"
+  },
+  "foncia:331695810": {
+    "source": "foncia",
+    "ref": "331695810",
+    "url": "https://fr.foncia.com/location/paris-75010/appartement-meuble/331695810.htm",
+    "price": 884,
+    "surface": 24,
+    "rooms": "1 pièces",
+    "location": "75010",
+    "score": 3.1,
+    "commute": 26,
+    "first_seen": "2026-12-02T09:14:17"
+  },
+  "foncia:331727515": {
+    "source": "foncia",
+    "ref": "331727515",
+    "url": "https://fr.foncia.com/location/vincennes-94300/appartement/331727515.htm",
+    "price": 862,
+    "surface": 36,
+    "rooms": "2 pièces",
+    "location": "94300",
+    "score": 5.8,
+    "commute": 20,
+    "first_seen": "2026-12-02T09:14:19"
+  },
+  "foncia:331519127": {
+    "source": "foncia",
+    "ref": "331519127",
+    "url": "https://fr.foncia.com/location/clichy-92110/appartement/331519127.htm",
+    "price": 825,
+    "surface": 23,
+    "rooms": "1 pièces",
+    "location": "92110",
+    "score": 0.0,
+    "commute": 42,
+    "first_seen": "2026-12-02T09:14:20"
   }
 }
