@@ -4162,5 +4162,29 @@
     "score": 0.0,
     "commute": 42,
     "first_seen": "2026-12-02T09:14:20"
+  },
+  "foncia:331727062": {
+    "source": "foncia",
+    "ref": "331727062",
+    "url": "https://fr.foncia.com/location/paris-75013/appartement-meuble/331727062.htm",
+    "price": 858,
+    "surface": 26,
+    "rooms": "1 pièces",
+    "location": "75013",
+    "score": 3.5,
+    "commute": 24,
+    "first_seen": "2026-12-03T11:33:57"
+  },
+  "foncia:331696637": {
+    "source": "foncia",
+    "ref": "331696637",
+    "url": "https://fr.foncia.com/location/paris-75018/appartement/331696637.htm",
+    "price": 980,
+    "surface": 33,
+    "rooms": "2 pièces",
+    "location": "75018",
+    "score": 2.6,
+    "commute": 40,
+    "first_seen": "2026-12-03T11:33:58"
   }
 }
