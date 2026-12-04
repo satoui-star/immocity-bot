@@ -4198,5 +4198,17 @@
     "score": 4.8,
     "commute": 20,
     "first_seen": "2026-12-04T16:11:02"
+  },
+  "foncia:331727639": {
+    "source": "foncia",
+    "ref": "331727639",
+    "url": "https://fr.foncia.com/location/paris-75013/appartement/331727639.htm",
+    "price": 878,
+    "surface": 25,
+    "rooms": "1 pièces",
+    "location": "75013",
+    "score": 2.8,
+    "commute": 24,
+    "first_seen": "2026-12-04T23:12:45"
   }
 }
