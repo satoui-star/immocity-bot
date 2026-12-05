@@ -4210,5 +4210,17 @@
     "score": 2.8,
     "commute": 24,
     "first_seen": "2026-12-04T23:12:45"
+  },
+  "foncia:331727365": {
+    "source": "foncia",
+    "ref": "331727365",
+    "url": "https://fr.foncia.com/location/montrouge-92120/appartement/331727365.htm",
+    "price": 850,
+    "surface": 30,
+    "rooms": "1 pièces",
+    "location": "92120",
+    "score": 2.2,
+    "commute": 35,
+    "first_seen": "2026-12-05T21:30:36"
   }
 }
