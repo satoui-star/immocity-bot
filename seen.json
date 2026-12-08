@@ -4282,5 +4282,41 @@
     "score": 2.2,
     "commute": 35,
     "first_seen": "2026-12-07T22:51:47"
+  },
+  "foncia:331735159": {
+    "source": "foncia",
+    "ref": "331735159",
+    "url": "https://fr.foncia.com/location/paris-75010/appartement/331735159.htm",
+    "price": 877,
+    "surface": 24,
+    "rooms": "1 pièces",
+    "location": "75010",
+    "score": 3.2,
+    "commute": 26,
+    "first_seen": "2026-12-08T20:00:16"
+  },
+  "foncia:331735679": {
+    "source": "foncia",
+    "ref": "331735679",
+    "url": "https://fr.foncia.com/location/maisons-alfort-94700/appartement/331735679.htm",
+    "price": 799,
+    "surface": 29,
+    "rooms": "2 pièces",
+    "location": "94700",
+    "score": 4.5,
+    "commute": 4,
+    "first_seen": "2026-12-08T20:00:17"
+  },
+  "foncia:331697040": {
+    "source": "foncia",
+    "ref": "331697040",
+    "url": "https://fr.foncia.com/location/boulogne-billancourt-92100/appartement/331697040.htm",
+    "price": 839,
+    "surface": 24,
+    "rooms": "1 pièces",
+    "location": "92100",
+    "score": 1.1,
+    "commute": 38,
+    "first_seen": "2026-12-08T20:00:18"
   }
 }
