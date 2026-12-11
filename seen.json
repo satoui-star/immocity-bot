@@ -4318,5 +4318,29 @@
     "score": 1.1,
     "commute": 38,
     "first_seen": "2026-12-08T20:00:18"
+  },
+  "foncia:331715894": {
+    "source": "foncia",
+    "ref": "331715894",
+    "url": "https://fr.foncia.com/location/paris-75013/appartement/331715894.htm",
+    "price": 844,
+    "surface": 24,
+    "rooms": "1 pièces",
+    "location": "75013",
+    "score": 2.8,
+    "commute": 24,
+    "first_seen": "2026-12-11T00:52:04"
+  },
+  "foncia:331726926": {
+    "source": "foncia",
+    "ref": "331726926",
+    "url": "https://fr.foncia.com/location/issy-les-moulineaux-92130/appartement-meuble/331726926.htm",
+    "price": 980,
+    "surface": 26,
+    "rooms": "2 pièces",
+    "location": "92130",
+    "score": 0.6,
+    "commute": 35,
+    "first_seen": "2026-12-11T00:52:05"
   }
 }
