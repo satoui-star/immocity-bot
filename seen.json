@@ -4366,5 +4366,17 @@
     "score": 2.7,
     "commute": 24,
     "first_seen": "2026-12-11T15:57:45"
+  },
+  "foncia:331735030": {
+    "source": "foncia",
+    "ref": "331735030",
+    "url": "https://fr.foncia.com/location/boulogne-billancourt-92100/appartement/331735030.htm",
+    "price": 970,
+    "surface": 36,
+    "rooms": "2 pièces",
+    "location": "92100",
+    "score": 3.8,
+    "commute": 38,
+    "first_seen": "2026-12-14T17:17:52"
   }
 }
