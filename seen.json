@@ -4378,5 +4378,17 @@
     "score": 3.8,
     "commute": 38,
     "first_seen": "2026-12-14T17:17:52"
+  },
+  "foncia:331737882": {
+    "source": "foncia",
+    "ref": "331737882",
+    "url": "https://fr.foncia.com/location/paris-75015/appartement/331737882.htm",
+    "price": 931,
+    "surface": 28,
+    "rooms": "2 pièces",
+    "location": "75015",
+    "score": 3.6,
+    "commute": 28,
+    "first_seen": "2026-12-15T13:24:00"
   }
 }
