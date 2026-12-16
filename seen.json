@@ -4390,5 +4390,17 @@
     "score": 3.6,
     "commute": 28,
     "first_seen": "2026-12-15T13:24:00"
+  },
+  "foncia:331731058": {
+    "source": "foncia",
+    "ref": "331731058",
+    "url": "https://fr.foncia.com/location/issy-les-moulineaux-92130/appartement/331731058.htm",
+    "price": 923,
+    "surface": 40,
+    "rooms": "2 pièces",
+    "location": "92130",
+    "score": 4.9,
+    "commute": 35,
+    "first_seen": "2026-12-16T06:42:41"
   }
 }
