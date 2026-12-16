@@ -4402,5 +4402,17 @@
     "score": 4.9,
     "commute": 35,
     "first_seen": "2026-12-16T06:42:41"
+  },
+  "foncia:331729170": {
+    "source": "foncia",
+    "ref": "331729170",
+    "url": "https://fr.foncia.com/location/paris-75005/appartement/331729170.htm",
+    "price": 971,
+    "surface": 31,
+    "rooms": "1 pièces",
+    "location": "75005",
+    "score": 5.3,
+    "commute": 32,
+    "first_seen": "2026-12-16T17:36:48"
   }
 }
