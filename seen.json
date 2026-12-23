@@ -4450,5 +4450,29 @@
     "score": 3.1,
     "commute": 30,
     "first_seen": "2026-12-22T15:29:19"
+  },
+  "foncia:331711358": {
+    "source": "foncia",
+    "ref": "331711358",
+    "url": "https://fr.foncia.com/location/paris-75010/appartement/331711358.htm",
+    "price": 963,
+    "surface": 29,
+    "rooms": "1 pièces",
+    "location": "75010",
+    "score": 4.2,
+    "commute": 26,
+    "first_seen": "2026-12-23T20:11:51"
+  },
+  "foncia:331738271": {
+    "source": "foncia",
+    "ref": "331738271",
+    "url": "https://fr.foncia.com/location/paris-75019/appartement/331738271.htm",
+    "price": 979,
+    "surface": 31,
+    "rooms": "2 pièces",
+    "location": "75019",
+    "score": 1.5,
+    "commute": 38,
+    "first_seen": "2026-12-23T20:11:52"
   }
 }
