@@ -4474,5 +4474,17 @@
     "score": 1.5,
     "commute": 38,
     "first_seen": "2026-12-23T20:11:52"
+  },
+  "foncia:331705636": {
+    "source": "foncia",
+    "ref": "331705636",
+    "url": "https://fr.foncia.com/location/vanves-92170/appartement/331705636.htm",
+    "price": 990,
+    "surface": 38,
+    "rooms": "2 pièces",
+    "location": "92170",
+    "score": 3.1,
+    "commute": 35,
+    "first_seen": "2026-12-24T13:44:27"
   }
 }
