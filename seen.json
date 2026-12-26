@@ -4486,5 +4486,17 @@
     "score": 3.1,
     "commute": 35,
     "first_seen": "2026-12-24T13:44:27"
+  },
+  "foncia:331735913": {
+    "source": "foncia",
+    "ref": "331735913",
+    "url": "https://fr.foncia.com/location/neuilly-sur-seine-92200/appartement/331735913.htm",
+    "price": 975,
+    "surface": 34,
+    "rooms": "2 pièces",
+    "location": "92200",
+    "score": 5.0,
+    "commute": 40,
+    "first_seen": "2026-12-26T23:00:57"
   }
 }
