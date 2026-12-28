@@ -4498,5 +4498,17 @@
     "score": 5.0,
     "commute": 40,
     "first_seen": "2026-12-26T23:00:57"
+  },
+  "citya:GES50372096-478": {
+    "source": "citya",
+    "ref": "GES50372096-478",
+    "url": "https://www.citya.com/annonces/location/appartement/maisons-alfort-94700/GES50372096-478",
+    "price": 950,
+    "surface": 38,
+    "rooms": "1 pièces",
+    "location": "94700",
+    "score": 5.1,
+    "commute": 4,
+    "first_seen": "2026-12-28T17:16:08"
   }
 }
