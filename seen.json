@@ -4510,5 +4510,29 @@
     "score": 5.1,
     "commute": 4,
     "first_seen": "2026-12-28T17:16:08"
+  },
+  "foncia:331731573": {
+    "source": "foncia",
+    "ref": "331731573",
+    "url": "https://fr.foncia.com/location/issy-les-moulineaux-92130/appartement/331731573.htm",
+    "price": 900,
+    "surface": 31,
+    "rooms": "1 pièces",
+    "location": "92130",
+    "score": 2.8,
+    "commute": 35,
+    "first_seen": "2026-12-29T16:41:30"
+  },
+  "citya:GES10640062-208": {
+    "source": "citya",
+    "ref": "GES10640062-208",
+    "url": "https://www.citya.com/annonces/location/appartement/vincennes-94300/GES10640062-208",
+    "price": 914,
+    "surface": 30,
+    "rooms": "2 pièces",
+    "location": "94300",
+    "score": 3.3,
+    "commute": 20,
+    "first_seen": "2026-12-29T16:41:31"
   }
 }
