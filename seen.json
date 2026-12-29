@@ -4534,5 +4534,17 @@
     "score": 3.3,
     "commute": 20,
     "first_seen": "2026-12-29T16:41:31"
+  },
+  "foncia:331736151": {
+    "source": "foncia",
+    "ref": "331736151",
+    "url": "https://fr.foncia.com/location/levallois-perret-92300/appartement/331736151.htm",
+    "price": 827,
+    "surface": 25,
+    "rooms": "1 pièces",
+    "location": "92300",
+    "score": 0.7,
+    "commute": 43,
+    "first_seen": "2026-12-29T22:25:32"
   }
 }
