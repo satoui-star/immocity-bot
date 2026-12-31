@@ -4546,5 +4546,17 @@
     "score": 0.7,
     "commute": 43,
     "first_seen": "2026-12-29T22:25:32"
+  },
+  "foncia:331735483": {
+    "source": "foncia",
+    "ref": "331735483",
+    "url": "https://fr.foncia.com/location/paris-75012/appartement/331735483.htm",
+    "price": 908,
+    "surface": 30,
+    "rooms": "2 pièces",
+    "location": "75012",
+    "score": 5.9,
+    "commute": 15,
+    "first_seen": "2026-12-31T18:55:21"
   }
 }
